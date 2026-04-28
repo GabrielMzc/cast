@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechCast - O podcast sobre tecnologia, inovação e futuro digital">
+    <title>TechCast - Podcast de Tecnologia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🎙️</span>
+                        <span class="logo-text">TechCast</span>
+                    </a>
+                    
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link active">Início</a></li>
+                        <li><a href="#episodes" class="nav-link">Episódios</a></li>
+                        <li><a href="#about" class="nav-link">Sobre</a></li>
+                        <li><a href="#contact" class="nav-link">Contato</a></li>
+                        <li><a href="#subscribe" class="btn-subscribe">Inscrever-se</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="pattern-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🎧 Novo episódio toda segunda-feira</span>
+                <h1 class="hero-title">
+                    O Futuro da <span class="gradient-text">Tecnologia</span> 
+                    Começa Aqui
+                </h1>
+                <p class="hero-description">
+                    Conversas profundas sobre inovação, desenvolvimento, inteligência artificial 
+                    e as tendências que estão moldando o mundo digital. Junte-se a milhares de 
+                    ouvintes apaixonados por tecnologia.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#episodes" class="btn btn-primary">
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M6.66667 5L13.3333 10L6.66667 15V5Z" fill="currentColor"/>
+                        </svg>
+                        Ouvir Agora
+                    </a>
+                    <a href="#about" class="btn btn-secondary">Saiba Mais</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Episódios</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Ouvintes</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">Avaliação</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="podcast-player-mock">
+                    <div class="player-header">
+                        <div class="album-art">
+                            <div class="album-gradient"></div>
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="player-info">
+                        <div class="wave-animation">
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                        </div>
+                        <p class="now-playing">Tocando agora: EP #147</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section class="episodes" id="episodes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🎯 Destaque</span>
+                <h2 class="section-title">Últimos Episódios</h2>
+                <p class="section-description">
+                    Explore nossos episódios mais recentes e mergulhe em discussões fascinantes 
+                    sobre o universo tech.
+                </p>
+            </div>
+            
+            <div class="episodes-grid">
+                <!-- Episode 1 -->
+                <article class="episode-card">
+                    <div class="episode-image">
+                        <div class="episode-thumbnail ep-1">
+                            <span class="ep-number">#150</span>
+                        </div>
+                        <button class="play-button" aria-label="Play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5.14v13.72L19 12L8 5.14z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <span class="episode-badge new">Novo</span>
+                    </div>
+                    <div class="episode-content">
+                        <span class="episode-date">15 Out 2025 • 45 min</span>
+                        <h3 class="episode-title">O Impacto da IA Generativa no Desenvolvimento</h3>
+                        <p class="episode-excerpt">
+                            Exploramos como ferramentas de IA estão revolucionando a forma como 
+                            desenvolvemos software e o futuro da programação.
+                        </p>
+                        <div class="episode-tags">
+                            <span class="tag">IA</span>
+                            <span class="tag">Desenvolvimento</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode 2 -->
+                <article class="episode-card">
+                    <div class="episode-image">
+                        <div class="episode-thumbnail ep-2">
+                            <span class="ep-number">#149</span>
+                        </div>
+                        <button class="play-button" aria-label="Play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5.14v13.72L19 12L8 5.14z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="episode-content">
+                        <span class="episode-date">8 Out 2025 • 52 min</span>
+                        <h3 class="episode-title">Cloud Computing: Estratégias para 2026</h3>
+                        <p class="episode-excerpt">
+                            Discutimos as principais tendências em cloud computing e como 
+                            preparar sua infraestrutura para o futuro.
+                        </p>
+                        <div class="episode-tags">
+                            <span class="tag">Cloud</span>
+                            <span class="tag">Infraestrutura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode 3 -->
+                <article class="episode-card">
+                    <div class="episode-image">
+                        <div class="episode-thumbnail ep-3">
+                            <span class="ep-number">#148</span>
+                        </div>
+                        <button class="play-button" aria-label="Play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5.14v13.72L19 12L8 5.14z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="episode-content">
+                        <span class="episode-date">1 Out 2025 • 38 min</span>
+                        <h3 class="episode-title">Segurança Cibernética em 2025</h3>
+                        <p class="episode-excerpt">
+                            Um mergulho profundo nas ameaças atuais e nas melhores práticas 
+                            para proteger seus sistemas e dados.
+                        </p>
+                        <div class="episode-tags">
+                            <span class="tag">Segurança</span>
+                            <span class="tag">Cibersegurança</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode 4 -->
+                <article class="episode-card">
+                    <div class="episode-image">
+                        <div class="episode-thumbnail ep-4">
+                            <span class="ep-number">#147</span>
+                        </div>
+                        <button class="play-button" aria-label="Play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5.14v13.72L19 12L8 5.14z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="episode-content">
+                        <span class="episode-date">24 Set 2025 • 48 min</span>
+                        <h3 class="episode-title">Web3 e o Futuro Descentralizado</h3>
+                        <p class="episode-excerpt">
+                            Entendendo blockchain, NFTs e como a web descentralizada está 
+                            mudando a internet como conhecemos.
+                        </p>
+                        <div class="episode-tags">
+                            <span class="tag">Web3</span>
+                            <span class="tag">Blockchain</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode 5 -->
+                <article class="episode-card">
+                    <div class="episode-image">
+                        <div class="episode-thumbnail ep-5">
+                            <span class="ep-number">#146</span>
+                        </div>
+                        <button class="play-button" aria-label="Play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5.14v13.72L19 12L8 5.14z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="episode-content">
+                        <span class="episode-date">17 Set 2025 • 41 min</span>
+                        <h3 class="episode-title">DevOps: Cultura e Automação</h3>
+                        <p class="episode-excerpt">
+                            Como implementar uma cultura DevOps efetiva e as ferramentas 
+                            essenciais para automação de pipelines.
+                        </p>
+                        <div class="episode-tags">
+                            <span class="tag">DevOps</span>
+                            <span class="tag">Automação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode 6 -->
+                <article class="episode-card">
+                    <div class="episode-image">
+                        <div class="episode-thumbnail ep-6">
+                            <span class="ep-number">#145</span>
+                        </div>
+                        <button class="play-button" aria-label="Play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5.14v13.72L19 12L8 5.14z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="episode-content">
+                        <span class="episode-date">10 Set 2025 • 55 min</span>
+                        <h3 class="episode-title">Mobile First: Design e Performance</h3>
+                        <p class="episode-excerpt">
+                            Estratégias para criar aplicações mobile de alta performance 
+                            com foco em UX e otimização.
+                        </p>
+                        <div class="episode-tags">
+                            <span class="tag">Mobile</span>
+                            <span class="tag">UX</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="section-footer">
+                <a href="#all-episodes" class="btn btn-outline">Ver Todos os Episódios</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">📻 Sobre o TechCast</span>
+                    <h2 class="section-title">Conversas que Moldam o Futuro</h2>
+                    <p class="about-description">
+                        O TechCast nasceu da paixão por tecnologia e do desejo de compartilhar 
+                        conhecimento de forma acessível. Desde 2022, trazemos discussões profundas 
+                        com especialistas da indústria, desenvolvedores, CTOs e visionários que 
+                        estão construindo o amanhã.
+                    </p>
+                    <p class="about-description">
+                        Cada episódio é cuidadosamente produzido para entregar insights valiosos, 
+                        mantendo um formato dinâmico e envolvente. Seja você um desenvolvedor 
+                        iniciante ou um profissional experiente, sempre há algo novo para aprender.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🎯</span>
+                            <span class="feature-text">Conteúdo de Qualidade</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🔥</span>
+                            <span class="feature-text">Temas Relevantes</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">💡</span>
+                            <span class="feature-text">Insights Práticos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-platforms">
+                    <h3 class="platforms-title">Disponível em</h3>
+                    <div class="platforms-grid">
+                        <a href="#" class="platform-link">
+                            <span class="platform-icon">🎵</span>
+                            <span class="platform-name">Spotify</span>
+                        </a>
+                        <a href="#" class="platform-link">
+                            <span class="platform-icon">🎧</span>
+                            <span class="platform-name">Apple Podcasts</span>
+                        </a>
+                        <a href="#" class="platform-link">
+                            <span class="platform-icon">📺</span>
+                            <span class="platform-name">YouTube</span>
+                        </a>
+                        <a href="#" class="platform-link">
+                            <span class="platform-icon">🔊</span>
+                            <span class="platform-name">Google Podcasts</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="subscribe">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2 class="newsletter-title">Não Perca Nenhum Episódio</h2>
+                    <p class="newsletter-description">
+                        Receba notificações sobre novos episódios, conteúdos exclusivos e 
+                        novidades do mundo tech direto no seu e-mail.
+                    </p>
+                </div>
+                <form class="newsletter-form">
+                    <input 
+                        type="email" 
+                        class="newsletter-input" 
+                        placeholder="Seu melhor e-mail" 
+                        required
+                    >
+                    <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">🎙️</span>
+                        <span class="logo-text">TechCast</span>
+                    </a>
+                    <p class="footer-tagline">
+                        O podcast que conecta você ao futuro da tecnologia.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Podcast</h4>
+                        <ul class="footer-list">
+                            <li><a href="#episodes">Episódios</a></li>
+                            <li><a href="#about">Sobre</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                            <li><a href="#team">Equipe</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Recursos</h4>
+                        <ul class="footer-list">
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#newsletter">Newsletter</a></li>
+                            <li><a href="#sponsors">Patrocinadores</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Legal</h4>
+                        <ul class="footer-list">
+                            <li><a href="#privacy">Privacidade</a></li>
+                            <li><a href="#terms">Termos de Uso</a></li>
+                            <li><a href="#cookies">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © 2025 TechCast. Todos os direitos reservados.
+                </p>
+                <p class="made-with">
+                    Feito com 💜 para a comunidade tech
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
